@@ -43,6 +43,14 @@ Linux 서버 취약점 진단 및 승인형 보안 조치 자동화
 | Risk Assessment | CVSS v3.1 |
 | Collaboration | Git, GitHub, Markdown |
 
+## Education & Training
+
+- KT Cloud TECH UP 사이버보안 교육과정 수강 중
+- 코리아 IT 아카데미 강남
+  - Linux 1 · 수강 완료 (24시간 과정)
+  - Linux 2 · 수강 완료 (24시간 과정)
+  - Linux 3 · 수강 중
+
 ## Currently Learning
 
 - Web Application Security
