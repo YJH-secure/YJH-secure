@@ -17,7 +17,6 @@ KT Cloud 사이버보안 교육과정 · 6인 팀 프로젝트 · 팀장
 | :---: | :---: | :---: |
 | 8종 구현 | 19/19 PASS | Ubuntu·Rocky FILE-01 |
 
-각 수치는 서로 다른 검증 범위이며 전체 실환경 통합 완료를 의미하지 않습니다.
 
 ### My Contribution
 
@@ -27,7 +26,6 @@ KT Cloud 사이버보안 교육과정 · 6인 팀 프로젝트 · 팀장
 - 모듈 연동 기준, PR 검토 및 통합 검증 조율
 - 별도 격리 교육 환경에서 개인 WebLab 위험 분석 보고서 3건 작성
 
-팀 성과와 개인 기여를 구분합니다. 전체 8종 실환경 통합, 신규 Central S4 실행 및 공통 VM의 실제 SSH-01 조치는 미완료이며 최신 기능 일부는 Draft PR에 보존되어 있습니다.
 
 [개인 기여 상세](https://yjh-secure.github.io/portfolio/secureops.html) · [팀 저장소](https://github.com/YJH-secure/SecureOps) · [최종 수행 현황 및 검증 범위](https://github.com/YJH-secure/SecureOps/blob/main/docs/final-project-status-20261201.md)
 
