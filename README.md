@@ -6,7 +6,7 @@
 
 [개인 포트폴리오](https://yjh-secure.github.io/portfolio/) · [기술 블로그 (Velog)](https://velog.io/@sunsuhak2020/posts) · [대표 프로젝트 SecureOps](https://github.com/YJH-secure/SecureOps)
 
-## Featured Project — SecureOps
+## KT cloud TechUp 기본 프로젝트 SecureOps
 
 **Linux 서버 취약점 진단 및 승인형 보안 조치 자동화**
 
@@ -18,7 +18,7 @@ KT Cloud 사이버보안 교육과정 · 6인 팀 프로젝트 · 팀장
 | 8종 구현 | 19/19 PASS | Ubuntu·Rocky FILE-01 |
 
 
-### My Contribution
+### 프로젝트 담당 역할
 
 - 보안 아키텍처와 공통 진단 정책 설계
 - JSON v1.2 결과 규격 및 CVSS v3.1 평가 기준 수립·조율
@@ -77,7 +77,5 @@ KT Cloud 사이버보안 교육과정 · 6인 팀 프로젝트 · 팀장
 - [Technical Blog](https://velog.io/@sunsuhak2020/posts)
 
 ---
-
-**Understand · Analyze · Verify · Improve**
 
 허가된 범위에서 보안 실습을 수행하고 실제 확인 결과, 검증 근거 및 미검증 사항을 구분해 기록하려고 합니다!
