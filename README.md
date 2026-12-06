@@ -1,8 +1,8 @@
-# YJH · Security Consulting Portfolio
+# 양지혁 보안 포트폴리오
 
-**Aspiring Security Consultant | Security Assessment & Penetration Testing**
+**보안 컨설턴트를 목표로**
 
-취약점의 원인을 분석하고, 검증 가능한 근거를 바탕으로 실효성 있는 보안 개선을 제안하는 기술 보안 컨설턴트를 목표로 합니다.
+취약점의 원인을 분석하고, 보안 개선을 제안하는 실력있는 기술 보안 컨설턴트가 되고자 하고있습니다!
 
 [개인 포트폴리오](https://yjh-secure.github.io/portfolio/) · [기술 블로그 (Velog)](https://velog.io/@sunsuhak2020/posts) · [대표 프로젝트 SecureOps](https://github.com/YJH-secure/SecureOps)
 
@@ -43,9 +43,9 @@ KT Cloud 사이버보안 교육과정 · 6인 팀 프로젝트 · 팀장
 
 ## Learning Path
 
-시스템 보안 기반 → 네트워크 보안 실습 → SecureOps 팀 프로젝트 → 웹 보안 분석 및 컨설팅 보고서 역량 확장
+시스템 보안 기반 → 네트워크 보안 실습 → SecureOps 팀 프로젝트 → 웹 보안 분석 및 컨설팅 보고서 역량을 키웠습니다
 
-*학습 방향을 나타내며 모든 분야의 실무 역량을 확보했다는 의미는 아닙니다.*
+
 
 ## Technical Experience
 
